@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "restaurantName": "one_green table",
+    "tagline": "Ein Tisch für alle.",
+    "phone": "+43 660 6590525",
+    "email": "onegreentable.ibk@gmail.com",
+    "instagram": "one_greentable",
+    "facebook": "p/One_green-table-100088518796555"
+  },
+  "hero": {
+    "eyebrow": "PRADL, INNSBRUCK",
+    "headline": "Ein Tisch.\nEin Menü.\nEin Abend.",
+    "subtext": "Bei one_green table sitzen alle Gäste an einem großen Tisch und bekommen ein fixes, mehrgängiges Überraschungsmenü — bio, regional, saisonal, mit Einflüssen aus aller Welt. Geleitet von Sonja Kapplmüller in der Defreggerstraße in Pradl."
+  },
+  "philosophy": {
+    "heading": "Die Idee dahinter",
+    "badge": "SEIT 2023 — SONJA KAPPLMÜLLER",
+    "paragraphs": [
+      "Ein Tisch statt vieler Tische. Bis zu zwölf Gäste sitzen gemeinsam — mal allein reserviert, mal in kleiner Runde mit fremden Gesichtern, die man am Ende des Abends nicht mehr fremd nennt.",
+      "Bio, regional und saisonal sind die Basis. Dazu bringt Sonja Einflüsse aus der ganzen Welt in die Küche — je nachdem, was die Saison gerade hergibt.",
+      "Vegetarisch, vegan auf Wunsch, ohne Dogma — einfach ehrlich gutes Essen mit klarem Fokus auf Qualität."
+    ]
+  },
+  "concept": {
+    "heading": "Der Abend",
+    "note": "Kein Bestellen von der Karte — ein fixes Menü, das der Abend selbst schreibt.",
+    "facts": [
+      { "value": "5 Gänge", "label": "Überraschungsmenü, wechselt saisonal" },
+      { "value": "12 Plätze", "label": "an einem gemeinsamen Tisch" },
+      { "value": "46 €", "label": "pro Person, Getränke separat" }
+    ]
+  },
+  "reviews": {
+    "heading": "Stimmen",
+    "note": "Ausgewählte Stimmen von Google — im Original oft länger, hier gekürzt.",
+    "ratingValue": "4.9",
+    "ratingCount": "86",
+    "items": [
+      { "quote": "Ein einzigartiges Konzept — und Sonja bringt bei jedem Gang echtes Können und Herzblut mit.", "rating": 5 },
+      { "quote": "Der Abend hier war einer der besten, die wir je hatten. Man merkt die Leidenschaft in jedem Teller.", "rating": 5 },
+      { "quote": "Fünf Gänge, ein großer Tisch, echte Gastfreundschaft — genau das haben wir an diesem Abend erlebt.", "rating": 5 },
+      { "quote": "Ein Tisch, fremde Gesichter, ein geteiltes Menü — ungewohnt offen und herzlich für Österreich.", "rating": 5 },
+      { "quote": "Wir waren sogar ein zweites Mal da, bevor wir uns getraut haben zu bewerten — das Konzept hält, was es verspricht.", "rating": 5 },
+      { "quote": "Fast schon Sterne-Niveau — und Sonja macht das alles ganz allein, mit spürbarer Hingabe.", "rating": 5 },
+      { "quote": "Saisonal, meist bio, auf Wunsch vegan — dazu Naturweine und alkoholfreie Cocktails, alles mit Bedacht ausgewählt.", "rating": 5 },
+      { "quote": "Ein Silvesterabend am großen Tisch: fünf Gänge, kreativ und mit viel Geschmack zubereitet.", "rating": 5 }
+    ]
+  },
+  "gallery": {
+    "heading": "Einblicke",
+    "images": [
+      "assets/gallery/interieur-tisch-1.jpg",
+      "assets/gallery/gericht-mais-fritter.jpg",
+      "assets/gallery/gericht-burrata-salat.jpg",
+      "assets/gallery/gericht-suppe.jpg",
+      "assets/gallery/interieur-tisch-2.jpg",
+      "assets/gallery/gericht-dessert.jpg"
+    ]
+  },
+  "reservation": {
+    "heading": "Platz reservieren",
+    "text": "Schreib uns kurz, wir bestätigen deinen Platz per E-Mail zurück.",
+    "hoursNote": "Di – Sa, ab 19:00 Uhr",
+    "formHint": "Oder gleich das Formular ausfüllen",
+    "ctaLabel": "Platz anfragen"
+  },
+  "hoursLocation": {
+    "heading": "Öffnungszeiten & Lage",
+    "address": "Defreggerstraße 21, 6020 Innsbruck",
+    "hours": [
+      { "days": "Di – Sa", "time": "19:00 – 22:00" },
+      { "days": "So, Mo, Feiertage", "time": "Geschlossen" }
+    ],
+    "mapNote": "Pradl, wenige Gehminuten vom Pradler Platz",
+    "mapQuery": "Defreggerstraße 21, 6020 Innsbruck"
+  }
+}
