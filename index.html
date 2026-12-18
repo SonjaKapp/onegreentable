@@ -89,7 +89,12 @@
     </div>
   </div>
 </nav>
-
+<!-- TEMP: nach 21.12.2026 löschen -->
+<div style="background:#2f8452;color:#fbfaf6;text-align:center;padding:10px 16px;font-size:15px;">
+  Ausnahmsweise geöffnet: <strong>Montag, 21.12.</strong>, 19:00–22:00 Uhr — <a href="#reservierung" style="color:inherit;text-decoration:underline;">jetzt Platz anfragen</a>
+</div>
+<!-- /TEMP -->
+  
 <header class="hero wrap">
   <div class="panel veg-tomato">
     <div class="hero-eyebrow mono" id="hero-eyebrow"></div>
@@ -101,6 +106,7 @@
     </div>
   </div>
 </header>
+
 
 <section id="philosophie" class="panel-wrap">
   <div class="wrap">
@@ -185,7 +191,7 @@
             <div>
               <label for="res-date">Wunschtermin</label>
               <input type="text" id="res-date" name="date" placeholder="Datum wählen" autocomplete="off">
-              <span class="field-note mono" id="res-date-note">nur Di–Sa buchbar</span>
+              <span class="field-note mono" id="res-date-note">nur Di–Sa buchbar (+ Mo 21.12)</span>
             </div>
           </div>
           <div>
@@ -218,6 +224,7 @@
         <div class="hours-box">
           <span class="hours-box-label mono">Öffnungszeiten</span>
           <div id="hours-list"></div>
+          <!-- TEMP --><p style="margin-top:12px;font-weight:600;">Ausnahme: Mo, 21.12.2026 geöffnet, 19:00–22:00</p><!-- /TEMP -->
         </div>
       </div>
     </div>
@@ -460,6 +467,7 @@ function render(data) {
 
   // Datumsfeld: echter Kalender, So & Mo direkt ausgegraut/nicht wählbar
   const dateInput = document.getElementById('res-date');
+  const EXTRA_OPEN_DATES = ['2026-12-21'];
   let picker = null;
   if (window.flatpickr) {
     picker = window.flatpickr(dateInput, {
@@ -469,7 +477,11 @@ function render(data) {
       altFormat: 'd.m.Y',
       minDate: 'today',
       allowInput: false,
-      disable: [ (date) => date.getDay() === 0 || date.getDay() === 1 ]
+      disable: [ (date) => {
+    const iso = window.flatpickr.formatDate(date, 'Y-m-d');
+    if (EXTRA_OPEN_DATES.includes(iso)) return false;
+    return date.getDay() === 0 || date.getDay() === 1;
+  } ]
     });
   }
 
